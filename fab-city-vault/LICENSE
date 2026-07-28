@@ -1,0 +1,20 @@
+Fab City Constellation — Vault Content License
+================================================
+
+All content in this `fab-city-vault/` directory (network, ecosystem, events,
+projects, and needs notes) is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+Or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
+
+You are free to share and adapt this material for any purpose, including
+commercially, as long as you give appropriate credit to the Fab City
+Constellation project and indicate if changes were made.
+
+The application code in the rest of this repository (index.html and any
+future source files outside `fab-city-vault/`) is licensed separately
+under the GNU Affero General Public License v3.0 — see the root LICENSE
+file.
